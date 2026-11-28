@@ -1,0 +1,164 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  color: white;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.container {
+  background: white;
+  width: 90%;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #0004;
+  margin-bottom: 30px;
+}
+
+section {
+  text-align: center;
+}
+
+h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+p {
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0 20px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1e3a8a;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.progress {
+  background: #ddd;
+  height: 10px;
+  border-radius: 10px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+#progressBar {
+  background: #22c55e;
+  height: 100%;
+  width: 0%;
+  transition: 0.3s;
+}
+
+#question {
+  margin: 25px 0;
+  color: #172554;
+}
+
+.answer-btn {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  background: #e0e7ff;
+  color: #172554;
+  text-align: left;
+}
+
+.answer-btn:hover {
+  background: #c7d2fe;
+}
+
+.correct {
+  background: #16a34a !important;
+  color: white !important;
+}
+
+.wrong {
+  background: #dc2626 !important;
+  color: white !important;
+}
+
+#feedback {
+  font-weight: bold;
+  min-height: 25px;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .stats {
+    font-size: 12px;
+  }
+}
